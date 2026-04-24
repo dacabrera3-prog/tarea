@@ -4,6 +4,8 @@
 
     "module": "esnext",
 
+    "ignoreDeprecations": "6.0",
+
     "moduleResolution": "node",
 
 
@@ -48,7 +50,9 @@
 
     "strictNullChecks": true,
 
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+
+    "types": ["jest", "node"]
 
   }
 
